@@ -69,7 +69,7 @@ nav_order: 1
   <div class="paper-block">
   <p><b>65. TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xuwei Ding, Skylar Zhai, Linxin Song, Jiarui Feng, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Huajun Xi, Junnan Li, Jingcheng Liang, Jieyu Zhao, Yinglong Xia, Hong Li, Jian Kang</p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>AAAI 2027</b> (Geometric & Spatial Reasoning in VLMs Workshop, Oral)</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>AAAI 2027</b> (Geometric & Spatial Reasoning in VLMs Workshop, 🏆 <b>Oral</b>)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2611.25387">[Paper]</a> </p>
   </div>
 
@@ -182,7 +182,7 @@ nav_order: 1
   <div class="paper-block">
   <p><b>49. KVEraser: Learning to Steer KV Cache for Efficient Localized Context Erasing</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Mufei Li, Shikun Liu, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan, Pan Li</p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>ICML 2026</b> (Memorization on Foundation Models Workshop, 🏆  <b>Oral</b>)</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>ICML 2026</b> (Memorization on Foundation Models Workshop, 🏆 <b>Oral</b>)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://arxiv.org/pdf/2606.17034">[Paper]</a> </p>
   </div>
 
@@ -210,7 +210,7 @@ nav_order: 1
   <div class="paper-block">
   <p><b>45. RAG over Tables: Hierarchical Memory Index, Multi-Stage Retrieval, and Benchmarking</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Jiaru Zou*, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>*, Sirui Chen, Xinrui He, Zihao Li, Yada Zhu, Jiawei Han, Jingrui He</p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>ACL 2026</b> (Findings), <b>ICLR 2026</b> (LLM Reasoning Workshop, 🏆 Oral, 8 of 159 Accepted)</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>ACL 2026</b> (Findings), <b>ICLR 2026</b> (LLM Reasoning Workshop, 🏆 <b>Oral</b>, 8 of 159 Accepted)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2504.01346">[Paper]</a> <a href="https://github.com/jiaruzouu/T-RAG">[GitHub]</a> <a href="https://huggingface.co/collections/jiaruz2/multitableqa">[HuggingFace]</a> </p>
   </div>
 
