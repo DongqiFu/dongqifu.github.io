@@ -53,7 +53,7 @@ nav_order: 1
   <div class="paper-block">
   <p><b>1. Code as Agent Harness</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xuying Ning, Katherine Tieu, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Tianxin Wei, Zihao Li, Yuanchen Bei, Jiaru Zou, Mengting Ai, Zhining Liu, Ting-Wei Li, Lingjie Chen, Yanjun Zhao, Ke Yang, Bingxuan Li, Cheng Qian, Gaotang Li, Xiao Lin, Zhichen Zeng, Ruizhong Qiu, Sirui Chen, Yifan Sun, Xiyuan Yang, Ruida Wang, Rui Pan, Chenyuan Yang, Dylan Zhang, Liri Fang, Zikun Cui, Yang Cao, Pan Chen, Dorothy Sun, Ren Chen, Mahesh Srinivasan, Nipun Mathur, Yinglong Xia, Hong Li, Hong Yan, Pan Lu, Lingming Zhang, Tong Zhang, Hanghang Tong, Jingrui He</p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://huggingface.co/papers/date/2026-05-19">[#1 Paper of the Day, 🤗 HuggingFace]</a> </p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://huggingface.co/papers/date/2026-05-19">[#1 Paper of the Day at HuggingFace 🤗]</a> </p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2605.18747">[arXiv]</a> <a href="https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers">[GitHub]</a> <a href="https://huggingface.co/papers/2605.18747">[HuggingFace]</a> <a href="https://code-as-harness.github.io/code-as-harness-webpage/">[Website]</a> </p>
   </div>
 
@@ -67,17 +67,24 @@ nav_order: 1
   <p></p>
 
   <div class="paper-block">
-  <p><b>64. Agentic Reasoning for Large Language Models</b></p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Tianxin Wei*, Ting-Wei Li*, Zhining Liu*, Xuying Ning, Ze Yang, Jiaru Zou, Zhichen Zeng, Ruizhong Qiu, Xiao Lin, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Zihao Li, Mengting Ai, Duo Zhou, Wenxuan Bao, Yunzhe Li, Gaotang Li, Cheng Qian, Yu Wang, Xiangru Tang, Yin Xiao, Liri Fang, Hui Liu, Xianfeng Tang, Yuji Zhang, Chi Wang, Jiaxuan You, Heng Ji, Hanghang Tong, Jingrui He</p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <b>TMLR 2026</b>, <a href="https://huggingface.co/papers/date/2026-01-22">[#1 Paper of the Day, 🤗 HuggingFace]</a> </p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2601.12538">[Paper]</a> <a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">[GitHub]</a> <a href="https://huggingface.co/papers/2601.12538">[HuggingFace]</a> </p>
+  <p><b>65. TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs</b></p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xuwei Ding, Skylar Zhai, Linxin Song, Jiarui Feng, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Huajun Xi, Junnan Li, Jingcheng Liang, Jieyu Zhao, Yinglong Xia, Hong Li, Jian Kang</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>AAAI 2027</b> (Geometric & Spatial Reasoning in VLMs Workshop, Oral)</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2611.25387">[Paper]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>63. ChronoID: Infusing Explicit Temporal Signals into Semantic IDs for Generative Recommendation</b></p>
+  <p><b>64. ChronoID: Infusing Explicit Temporal Signals into Semantic IDs for Generative Recommendation</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Dongdong Nian, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Chenliang Xu, Yinglong Xia, Hong Li, Hong Yan, Jian Kang</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>WSDM 2027</b> </p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="http://arxiv.org/pdf/2606.14260">[Paper]</a> </p>
+  </div>
+
+  <div class="paper-block">
+  <p><b>63. Agentic Reasoning for Large Language Models</b></p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Tianxin Wei*, Ting-Wei Li*, Zhining Liu*, Xuying Ning, Ze Yang, Jiaru Zou, Zhichen Zeng, Ruizhong Qiu, Xiao Lin, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Zihao Li, Mengting Ai, Duo Zhou, Wenxuan Bao, Yunzhe Li, Gaotang Li, Cheng Qian, Yu Wang, Xiangru Tang, Yin Xiao, Liri Fang, Hui Liu, Xianfeng Tang, Yuji Zhang, Chi Wang, Jiaxuan You, Heng Ji, Hanghang Tong, Jingrui He</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <b>TMLR 2026</b></p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2601.12538">[Paper]</a> <a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">[GitHub]</a> <a href="https://huggingface.co/papers/date/2026-01-22">[#1 Paper of the Day at HuggingFace 🤗]</a>  </p>
   </div>
 
   <div class="paper-block">
