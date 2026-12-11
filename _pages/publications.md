@@ -67,10 +67,24 @@ nav_order: 1
   <p></p>
 
   <div class="paper-block">
-  <p><b>65. TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs</b></p>
+  <p><b>67. TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xuwei Ding, Skylar Zhai, Linxin Song, Jiarui Feng, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Huajun Xi, Junnan Li, Jingcheng Liang, Jieyu Zhao, Yinglong Xia, Hong Li, Jian Kang</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>AAAI 2027</b> (Geometric & Spatial Reasoning in VLMs Workshop, 🏆 <b>Oral</b>)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2611.25387">[Paper]</a> </p>
+  </div>
+
+  <div class="paper-block">
+  <p><b>66. Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval</b></p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Shubhanshu Mishra, Sourabh Kulkarni, Wenhan Gao, Wenjun Zhao, Alvin Chen, Jiarui Feng, Xiyuan Wang, Wenyu Wang, Luoshu Wang, Yao Wu, Zheng Wu, Nazanin Khosravani, Li Yu, Ke Pan, Haomin Yu, Chenglin Wei, Tao Jia, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Jerry Fu, Sri Reddy, Hong Li</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>WSDM 2027</b> (Industry) </p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="">[To Appear]</a> </p>
+  </div>
+
+  <div class="paper-block">
+  <p><b>65. Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations</b></p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Wenhan Gao, Sourabh Kulkarni, Shubhanshu Mishra, Wenjun Zhao, Alvin Chen, Jiarui Feng, Xiyuan Wang, Wenyu Wang, Luoshu Wang, Yao Wu, Zheng Wu, Nazanin Khosravani, Li Yu, Ke Pan, Haomin Yu, Chenglin Wei, Tao Jia, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Jerry Fu, Sri Reddy, Hong Li</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>WSDM 2027</b> (Industry) </p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="">[To Appear]</a> </p>
   </div>
 
   <div class="paper-block">
