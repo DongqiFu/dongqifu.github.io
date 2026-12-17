@@ -158,7 +158,7 @@ My work has been deployed in production across three major Meta platforms:
 [**University of Illinois Urbana-Champaign (UIUC)**](https://illinois.edu/), 2019 - 2024
 * Ph.D. in Computer Science
 * Advisor: Prof. [Jingrui He](https://www.hejingrui.org/)
-zhe
+
 [**University of Southern California (USC)**](https://www.usc.edu/), 2017 - 2018
 * M.Sc. in Data Informatics
 * Advisor: Prof. [T. K. Satish Kumar](http://www.tkskwork.org/)
