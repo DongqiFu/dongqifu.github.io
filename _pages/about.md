@@ -36,7 +36,7 @@ social: true
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    font-weight: 600;
+    font-weight: 400;
   }
 
   .research-topic i {
