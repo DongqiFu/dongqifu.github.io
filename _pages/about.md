@@ -95,7 +95,7 @@ social: true
   }
 </style>
 
-I am a **Senior Research Scientist** at [Meta MRS](https://github.com/meta-recsys) and an **Associate Editor** at [ACM Computing Surveys](https://dl.acm.org/journal/csur/editorial-board). My research focuses on 
+I am a **Senior Research Scientist** at [Meta MRS](https://github.com/meta-recsys) and an **Associate Editor** at [ACM Computing Surveys](https://dl.acm.org/journal/csur/editorial-board). I work on 
 
 <div class="research-focus">
   <span class="research-topic">
@@ -112,7 +112,7 @@ I am a **Senior Research Scientist** at [Meta MRS](https://github.com/meta-recsy
   </span>
 </div>
 
-My research has been deployed in production across three major Meta platforms:
+My work has been deployed in production across three major Meta platforms:
 
 <div class="production-impact">
 
