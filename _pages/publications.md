@@ -67,80 +67,80 @@ nav_order: 1
   <p></p>
 
   <div class="paper-block">
-  <p><b>67. TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs</b></p>
+  <p><b>67. EvoHarness-RL: Learning Runtime Harness Coordination for Self-Evolving Agents</b></p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xuying Ning, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Tianxin Wei, Yuanchen Bei, Xiyuan Yang, Wujiang Xu, Yueqi Song, Bingxuan Li, Zihao Li, Hanqing Zeng, Xiang Shen, Yajuan Wang, Yifan Wu, Qifan Wang, Jiayi Liu, Hong Li, Yinglong Xia, Xiangjun Fan, Hanghang Tong, Jingrui He</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>ICLR 2027</b>, <b>COLM 2026</b> (Lifelong Agents Workshop)</p>
+  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://arxiv.org/pdf/2608.05446">[Paper]</a> </p>
+  </div>
+
+  <div class="paper-block">
+  <p><b>66. TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xuwei Ding, Skylar Zhai, Linxin Song, Jiarui Feng, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Huajun Xi, Junnan Li, Jingcheng Liang, Jieyu Zhao, Yinglong Xia, Hong Li, Jian Kang</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>AAAI 2027</b> (Geometric & Spatial Reasoning in VLMs Workshop, 🏆 <b>Oral</b>)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2611.25387">[Paper]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>66. Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval</b></p>
+  <p><b>65. Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Shubhanshu Mishra, Sourabh Kulkarni, Wenhan Gao, Wenjun Zhao, Alvin Chen, Jiarui Feng, Xiyuan Wang, Wenyu Wang, Luoshu Wang, Yao Wu, Zheng Wu, Nazanin Khosravani, Li Yu, Ke Pan, Haomin Yu, Chenglin Wei, Tao Jia, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Jerry Fu, Sri Reddy, Hong Li</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>WSDM 2027</b> (Industry) </p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="">[To Appear]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>65. Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations</b></p>
+  <p><b>64. Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Wenhan Gao, Sourabh Kulkarni, Shubhanshu Mishra, Wenjun Zhao, Alvin Chen, Jiarui Feng, Xiyuan Wang, Wenyu Wang, Luoshu Wang, Yao Wu, Zheng Wu, Nazanin Khosravani, Li Yu, Ke Pan, Haomin Yu, Chenglin Wei, Tao Jia, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Jerry Fu, Sri Reddy, Hong Li</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>WSDM 2027</b> (Industry) </p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="">[To Appear]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>64. ChronoID: Infusing Explicit Temporal Signals into Semantic IDs for Generative Recommendation</b></p>
+  <p><b>63. ChronoID: Infusing Explicit Temporal Signals into Semantic IDs for Generative Recommendation</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Dongdong Nian, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Chenliang Xu, Yinglong Xia, Hong Li, Hong Yan, Jian Kang</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>WSDM 2027</b> </p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="http://arxiv.org/pdf/2606.14260">[Paper]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>63. Agentic Reasoning for Large Language Models</b></p>
+  <p><b>62. Agentic Reasoning for Large Language Models</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Tianxin Wei*, Ting-Wei Li*, Zhining Liu*, Xuying Ning, Ze Yang, Jiaru Zou, Zhichen Zeng, Ruizhong Qiu, Xiao Lin, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Zihao Li, Mengting Ai, Duo Zhou, Wenxuan Bao, Yunzhe Li, Gaotang Li, Cheng Qian, Yu Wang, Xiangru Tang, Yin Xiao, Liri Fang, Hui Liu, Xianfeng Tang, Yuji Zhang, Chi Wang, Jiaxuan You, Heng Ji, Hanghang Tong, Jingrui He</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <b>TMLR 2026</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><a href="https://arxiv.org/pdf/2601.12538">[Paper]</a> <a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">[GitHub]</a> <a href="https://huggingface.co/papers/date/2026-01-22">[#1 Paper of the Day at HuggingFace 🤗]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>62. Towards Direct Latent-Space Synthesis for Parallel Branches in LLM-Agent Workflows</b></p>
+  <p><b>61. Towards Direct Latent-Space Synthesis for Parallel Branches in LLM-Agent Workflows</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Shikun Liu, Mufei Li, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan, Pan Li</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>NeurIPS 2026</b>, <b>ICML 2026</b> (Graph Foundation Models Workshop)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://arxiv.org/pdf/2606.14672">[Paper]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>61. ReGDiff: Guided Diffusion in Regulated Latent Space for Exploring Metamaterial Voxel Geometry</b></p>
+  <p><b>60. ReGDiff: Guided Diffusion in Regulated Latent Space for Exploring Metamaterial Voxel Geometry</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Wangzhi Zhan, Jianpeng Chen, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Dawei Zhou</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>NeurIPS 2026</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://arxiv.org/pdf/2609.34231">[Paper]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>60. Cold-Start Recommendation: A Knowledge-Centric Perspective</b></p>
+  <p><b>59. Cold-Start Recommendation: A Knowledge-Centric Perspective</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Yuanchen Bei, Weizhi Zhang, Hyunsik Yoo, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Yinglong Xia, Hong Li, Philip S. Yu, Hanghang Tong</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>IEEE BigData 2026</b> (Tutorial)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="">[To Appear]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>59. Diagnostic Analysis for Large Language Model Reasoning</b></p>
+  <p><b>58. Diagnostic Analysis for Large Language Model Reasoning</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xinyu Liu, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Jun Wu </p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>EMNLP 2026</b> (Main)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://arxiv.org/pdf/2610.27245">[Paper]</a> </p>
   </div>
 
   <div class="paper-block">
-  <p><b>58. Predict, Don't Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models</b></p>
+  <p><b>57. Predict, Don't Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models</b></p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> Haobo Xu, Sirui Chen, Yuanchen Bei, Lingjie Chen, Yuchen Yan, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Jingrui He, Hanghang Tong</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>EMNLP 2026</b> (Main)</p>
   <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://arxiv.org/pdf/2609.02108">[Paper]</a> </p>
-  </div>
-
-  <div class="paper-block">
-  <p><b>57. EvoHarness-RL: Learning Self-Evolving Runtime Harness for Long-Horizon LLM Agents</b></p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span>Xuying Ning, <b><span style="text-decoration: underline; text-decoration-thickness: 1.5px;">Dongqi Fu</span></b>, Tianxin Wei, Hanqing Zeng, Yuanchen Bei, Bingxuan Li, Zihao Li, Qifan Wang, Xiang Shen, Yifan Wu, Jiayi Liu, Hong Li, Yinglong Xia, Xiangjun Fan, Hanghang Tong, Jingrui He</p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span><b>COLM 2026</b> (Lifelong Agents Workshop)</p>
-  <p><span style="font-size: 0.65em; vertical-align: middle;">🔻 </span> <a href="https://arxiv.org/pdf/2608.05446">[Paper]</a> </p>
   </div>
 
   <div class="paper-block">
