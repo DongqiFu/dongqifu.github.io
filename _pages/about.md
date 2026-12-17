@@ -1,3 +1,4 @@
+
 ---
 layout: about
 title: About
@@ -7,26 +8,158 @@ subtitle: <a href="https://github.com/DongqiFu">GitHub</a> | <a href="https://sc
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   address: >
-      <!---
+      <!--
       <center>
-              <p>dongqif2[at]illinois[dot]edu</p>
-      </center> -->
+          <p>dongqif2[at]illinois[dot]edu</p>
+      </center>
+      -->
 
-news: false  # includes a list of news items
-latest_posts: false  # includes a list of the newest posts
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true  # includes social icons at the bottom of the page
+news: false
+latest_posts: false
+selected_papers: false
+social: true
 ---
 
-I am a Senior Research Scientist at [Meta MRS](https://github.com/meta-recsys) and an Associate Editor at [ACM Computing Surveys](https://dl.acm.org/journal/csur/editorial-board). I work on Social Graph, AI, and Recommendation Systems.
+<style>
+  /* ===== Research Focus ===== */
+
+  .research-focus {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin: 18px 0 24px;
+  }
+
+  .research-topic {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 600;
+  }
+
+  .research-topic i {
+    font-size: 1.05em;
+  }
+
+  /* ===== Production Impact ===== */
+
+  .production-impact {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 16px 0 24px;
+  }
+
+  .production-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .production-logo {
+    width: 26px;
+    text-align: center;
+    font-size: 24px;
+    padding-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .production-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .production-name {
+    font-weight: 700;
+  }
+
+  .production-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .production-tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 6px;
+    background-color: rgba(128, 128, 128, 0.10);
+    border: 1px solid rgba(128, 128, 128, 0.15);
+    font-size: 0.85em;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+</style>
+
+I am a **Senior Research Scientist** at [Meta MRS](https://github.com/meta-recsys) and an **Associate Editor** at [ACM Computing Surveys](https://dl.acm.org/journal/csur/editorial-board). My research focuses on 
+
+<div class="research-focus">
+  <span class="research-topic">
+    <i class="fa-solid fa-diagram-project"></i>
+    Social Graphs
+  </span>
+  <span class="research-topic">
+    <i class="fa-solid fa-brain"></i>
+    Artificial Intelligence
+  </span>
+  <span class="research-topic">
+    <i class="fa-solid fa-ranking-star"></i>
+    Recommendation Systems
+  </span>
+</div>
+
+My research has been deployed in production across three major Meta platforms:
+
+<div class="production-impact">
+
+  <div class="production-row">
+    <i class="fa-brands fa-threads production-logo"></i>
+    <div class="production-content">
+      <span class="production-name">Threads</span>
+      <div class="production-tags">
+        <span class="production-tag">DAU Acquisition</span>
+        <span class="production-tag">DAU Retention</span>
+        <span class="production-tag">Feed Ranking</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="production-row">
+    <i class="fa-brands fa-instagram production-logo"
+       style="color: #E1306C;"></i>
+    <div class="production-content">
+      <span class="production-name">Instagram</span>
+      <div class="production-tags">
+        <span class="production-tag">Reels Cold-Start Content Retrieval</span>
+        <span class="production-tag">Feed Ranking</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="production-row">
+    <i class="fa-brands fa-facebook production-logo"
+       style="color: #0866FF;"></i>
+    <div class="production-content">
+      <span class="production-name">Facebook</span>
+      <div class="production-tags">
+        <span class="production-tag">User Interest Modeling</span>
+        <span class="production-tag">Ads Representation Modeling</span>
+        <span class="production-tag">Feed Ranking</span>
+      </div>
+    </div>
+  </div>
+
+</div>
 
 ### 🏫 **Education**
 [**University of Illinois Urbana-Champaign (UIUC)**](https://illinois.edu/), 2019 - 2024
 * Ph.D. in Computer Science
 * Advisor: Prof. [Jingrui He](https://www.hejingrui.org/)
-
+zhe
 [**University of Southern California (USC)**](https://www.usc.edu/), 2017 - 2018
 * M.Sc. in Data Informatics
 * Advisor: Prof. [T. K. Satish Kumar](http://www.tkskwork.org/)
