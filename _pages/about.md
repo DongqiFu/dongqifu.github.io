@@ -2,7 +2,8 @@
 layout: about
 title: About
 permalink: /
-subtitle: <a href="https://github.com/DongqiFu">GitHub</a> | <a href="https://scholar.google.com/citations?user=WByXZAcAAAAJ&hl=en">Google Scholar</a> | <a href="https://twitter.com/DongqiFu_UIUC">Twitter</a>
+subtitle: <a href="https://github.com/DongqiFu">GitHub</a> | <a href="https://scholar.google.com/citations?user=WByXZAcAAAAJ&hl=en">Google Scholar</a> | <a href="https://twitter.com/DongqiFu_UIUC">X</a> | <a href="https://www.linkedin.com/in/dongqi-fu/">Linkedin</a>
+
 
 profile:
   align: right
