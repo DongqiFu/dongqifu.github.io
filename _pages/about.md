@@ -98,15 +98,15 @@ I am a Senior Research Scientist at [Meta MRS](https://github.com/meta-recsys) a
 
 <div class="research-focus">
   <span class="research-topic">
-    <i class="fa-solid fa-diagram-project"></i>
+    <i class="fa-diagram-project"></i>
     Social Graphs
   </span>
   <span class="research-topic">
-    <i class="fa-solid fa-brain"></i>
+    <i class="fa-brain"></i>
     Artificial Intelligence
   </span>
   <span class="research-topic">
-    <i class="fa-solid fa-ranking-star"></i>
+    <i class="fa-ranking-star"></i>
     Recommendation Systems
   </span>
 </div>
